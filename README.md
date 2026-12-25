@@ -64,7 +64,6 @@ streamlit run main.py
 ```
 
 GitHub Codespaces로 열면 `.devcontainer/devcontainer.json`이 설치와 실행을 대신한다 (Python 3.11).
-이 문서를 쓰면서 다시 실행해 보지는 않았다.
 
 <br>
 
